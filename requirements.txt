@@ -1,0 +1,6 @@
+fastapi==0.166.0
+openai==3.66.0
+mcp==2.3.0
+pydantic-settings==2.16.4
+httpx==0.29.0
+pytest==9.2.0

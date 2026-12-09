@@ -1,5 +1,7 @@
 # Agent rekrutacyjny — Patryk Janaś
 
+Live Demo: https://vibecodingproject1-1t2p40q91-patricktheeprogrammers-projects.vercel.app
+
 Agent AI odpowiadający na pytania o CV, projekty i ograniczenia kandydata (rekrutacja MKM Labs, FDE).
 
 - **Czat:** strona główna (wymaga klucza dostępu)

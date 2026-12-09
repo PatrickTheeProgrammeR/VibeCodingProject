@@ -5,3 +5,7 @@ __pycache__/
 .venv/
 .vercel
 .pytest_cache/
+*.py[cod]
+.venv/
+venv/
+.idea/
